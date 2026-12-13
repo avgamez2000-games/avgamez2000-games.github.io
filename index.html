@@ -24,8 +24,8 @@ Privacy questions and requests: <a href="mailto:a.v.advertising.0@gmail.com">a.v
 
 <h2>The short version</h2>
 <ul>
-  <li>The game has its own online leaderboard. What it shows about you (nickname, flag, runner and
-      score) is stored in our database, hosted by Supabase. The rest of your game data is not sent to us.</li>
+  <li>The game has its own online leaderboard. What it shows about you (nickname, flag, runner,
+      player level and score) is stored in our database, hosted by Supabase. The rest of your game data is not sent to us.</li>
   <li>Your progress is saved on your device. If you sign in to Google Play Games, a copy is also
       saved in your own Google account.</li>
   <li>Achievements and cloud save are provided by Google Play Games Services.</li>
@@ -53,12 +53,12 @@ game sends the following to our database, which keeps your best score of each da
   <li>a random number made by the game for the leaderboard, with a secret key that proves the score is
       yours (we store only a fingerprint of the key),</li>
   <li>your score (the number of enemies you defeat in one run) and the time it arrived,</li>
-  <li>your nickname, the country flag you chose (if any) and the runner you use as your profile
-      picture.</li>
+  <li>your nickname, your player level, the country flag you chose (if any) and the runner you use as
+      your profile picture.</li>
 </ul>
-<p>Other players see your nickname, runner picture, score and flag. Your name from Google is never
+<p>Other players see your nickname, runner picture, player level, score and flag. Your name from Google is never
 used. A new player gets a random made-up nickname (like &quot;Player1A2B&quot;) until they choose their own,
-and the game does not show nicknames that contain rude words. A changed nickname, flag or runner
+and the game does not show nicknames that contain rude words. A changed nickname, level, flag or runner
 reaches the leaderboard with your next score. A new player starts with no flag; you can choose one, or
 go back to "No flag", in your profile. The game does not use your location for it.</p>
 <p>The database is hosted by <a href="https://supabase.com/privacy">Supabase</a> on servers in the
